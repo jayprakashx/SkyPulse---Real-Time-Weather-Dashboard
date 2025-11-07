@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Application</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+</head>
+<body>
+    <div class="main-container">
+        <div class="sidebar">
+            <div class="search-bar">
+                <input type="text" id="cityInput" placeholder="New York">
+                <select id="unitSelect">
+                    <option value="metric">°C</option>
+                    <option value="imperial">°F</option>
+                </select>
+                <button id="searchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+            <div class="weather-icon" id="weatherIcon"></div>
+            <div class="temperature" id="temperature"></div>
+            <div class="feels-like" id="feelsLike"></div>
+            <div class="weather-desc" id="weatherDesc"></div>
+            <hr>
+            <div class="date" id="date"></div>
+            <div class="location" id="location"></div>
+            <div id="error" class="error"></div>
+        </div>
+        <div class="content">
+            <h2>Today's Highlights</h2>
+            <div class="highlights-grid">
+                <div class="highlight">
+                    <div>Humidity</div>
+                    <i class="fa-solid fa-water"></i>
+                    <div id="humidity"></div>
+                </div>
+                <div class="highlight">
+                    <div>Wind Speed</div>
+                    <i class="fa-solid fa-wind"></i>
+                    <div id="wind"></div>
+                </div>
+                <div class="highlight">
+                    <div>Clouds</div>
+                    <i class="fa-solid fa-cloud"></i>
+                    <div id="clouds"></div>
+                </div>
+                <div class="highlight">
+                    <div>UV Index</div>
+                    <i class="fa-solid fa-sun"></i>
+                    <div id="uv"></div>
+                </div>
+                <div class="highlight">
+                    <div>Pressure</div>
+                    <i class="fa-solid fa-volcano"></i>
+                    <div id="pressure"></div>
+                </div>
+                <div class="highlight">
+                    <div>Sunrise</div>
+                    <i class="fa-solid fa-sun"></i>
+                    <div id="sunrise"></div>
+                </div>
+                <div class="highlight">
+                    <div>Sunset</div>
+                    <i class="fa-regular fa-sun"></i>
+                    <div id="sunset"></div>
+                </div>
+            </div>
+            <h2>This Week</h2>
+            <div class="week-forecast" id="weekForecast"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
